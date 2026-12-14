@@ -1,0 +1,51 @@
+@use 'colors' as *;
+@use 'mixins' as mixins;
+
+:host {
+  display: block;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+.notifications-hub {
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100vh;
+  overflow: hidden;
+
+  &__content {
+    @include mixins.scrollable();
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 16px;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 2px;
+  }
+
+  &__date {
+    padding-left: 8px;
+    color: $font-color-secondary;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+    height: 42px;
+  }
+}

@@ -71,4 +71,12 @@ describe('HomeComponent', () => {
         fixture.detectChanges();
         expect(releaseNotesService.showReleaseNotes).toHaveBeenCalled();
     });
+
+    it('closes the notifications hub on backdrop click', () => {
+        component.notificationsHub.open();
+
+        component.onBackdropClick();
+
+        expect(component.notificationsHub.isOpen()).toBe(false);
+    });
 });

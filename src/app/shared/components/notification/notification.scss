@@ -1,0 +1,94 @@
+@use 'colors' as *;
+
+.notification {
+  user-select: none;
+  --notification-accent: #{$font-color-primary};
+
+  &:hover {
+    .notification__action-close {
+      opacity: 1;
+    }
+  }
+
+  display: flex;
+  box-sizing: border-box;
+  padding: 12px;
+  gap: 8px;
+  border-radius: 24px;
+  border: 1.5px solid transparent;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.1);
+  background-color: $background-primary;
+
+  &__text-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+  }
+
+  &__header {
+    color: $font-color-primary;
+  }
+
+  &__text {
+    color: $font-color-primary;
+  }
+
+  &__date {
+    color: $font-color-secondary;
+    opacity: 0.7;
+  }
+
+  &__icon-section {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  &__action-section {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  &__action-close {
+    opacity: 0;
+    transition: opacity ease-in-out 0.2s;
+  }
+
+  &__icon {
+    height: 20px;
+    width: 20px;
+    font-size: 20px;
+    line-height: 20px;
+    color: var(--notification-accent);
+  }
+
+  &--success {
+    --notification-accent: #037971;
+  }
+
+  &--warning {
+    --notification-accent: #E95420;
+  }
+
+  &--error {
+    --notification-accent: #{$color-dangerous};
+  }
+
+  &--info {
+    --notification-accent: #506ea7;
+  }
+
+  &--neutral {
+    --notification-accent: $font-color-primary;
+  }
+
+  &--success,
+  &--warning,
+  &--error,
+  &--neutral,
+  &--info {
+    border-color: color-mix(in srgb, var(--notification-accent) 60%, transparent);
+  }
+}

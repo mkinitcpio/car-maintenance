@@ -47,6 +47,15 @@
     <button
       cm-button
       variant="transparent"
+      [active]="notificationsHubService.isOpen()"
+      (click)="openNotificationsHub()"
+    >
+      <mat-icon>notifications</mat-icon>
+    </button>
+
+    <button
+      cm-button
+      variant="transparent"
       (click)="openSettings()"
     >
       <mat-icon svgIcon="settings"/>

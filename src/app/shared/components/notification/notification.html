@@ -1,0 +1,26 @@
+<section [class]="`notification notification--${severity()}`">
+  <div class="notification__icon-section">
+    <mat-icon class="notification__icon">{{icon()}}</mat-icon>
+  </div>
+  <div class="notification__text-section">
+    @if (header()) {
+      <div class="notification__header" cmTextHeader="h3">
+        {{header()}}
+      </div>
+    }
+
+    <div class="notification__text" cmTextBody="b1">
+      {{text()}}
+    </div>
+
+    @if (date()) {
+      <span class="notification__date" cmTextBody="b3:medium">{{ date() | date: 'HH:mm' }}</span>
+    }
+
+  </div>
+  <div class="notification__action-section">
+    <button cm-button variant="transparent" size="xsmall" class="notification__action-close">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+</section>

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { MatIconModule } from '@angular/material/icon';
 import { MatTooltipModule } from '@angular/material/tooltip';
@@ -13,6 +13,7 @@ import { navigationButtons } from './navigation-buttons';
 import { filter } from 'rxjs/operators';
 import { CmButton } from '@shared/components/button/button';
 import { CmTextBody } from '@shared/components/typography/text-body/text-body';
+import { NotificationsHubService } from '@shared/components/notifications-hub/notifications-hub.service';
 
 @Component({
     changeDetection: ChangeDetectionStrategy.OnPush,
@@ -35,6 +36,8 @@ export class NavigationBarComponent implements OnInit {
   public navigationButtons: NavigationButton[] = navigationButtons;
   public currentRoute = '';
   public defaultRoute = 'maintenance';
+
+  public notificationsHubService = inject(NotificationsHubService);
 
   constructor(
     private dialogManagerService: DialogManagerService,
@@ -66,5 +69,9 @@ export class NavigationBarComponent implements OnInit {
 
   public onOpenDevTools(): void {
     this.electronService.remote.getCurrentWindow().webContents.openDevTools();
+  }
+
+  public openNotificationsHub(): void {
+    this.notificationsHubService.toggle();
   }
 }

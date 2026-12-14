@@ -3,4 +3,12 @@
   <div class="home__content">
     <router-outlet></router-outlet>
   </div>
+  <div
+    class="home__backdrop"
+    [class.home__backdrop--show]="notificationsHub.isOpen()"
+    (click)="onBackdropClick()"
+  ></div>
+  <section class="home__notifications" [class.home__notifications--show]="notificationsHub.isOpen()">
+    <cm-notifications-hub></cm-notifications-hub>
+  </section>
 </div>
