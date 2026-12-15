@@ -1,5 +1,14 @@
 {
+  "NOTIFICATIONS_HUB": {
+    "HEADER": "Уведомления"
+  },
   "PAGES": {
+    "HOME": {
+      "TITLE": "Главная",
+      "EXPENSES_BY_MONTH": "Расходы по месяцам",
+      "EXPENSES_BY_CATEGORY": "Расходы по категориям",
+      "OTHER": "Остальное"
+    },
     "WELCOME": {
       "SUBTITLE": "Создавай. Организовывай. Планируй.",
       "NEED_HELP": "Нужна помощь?",

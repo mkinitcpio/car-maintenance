@@ -1,5 +1,14 @@
 {
+  "NOTIFICATIONS_HUB": {
+    "HEADER": "Уведомления"
+  },
   "PAGES": {
+    "HOME": {
+      "TITLE": "Басты бет",
+      "EXPENSES_BY_MONTH": "Айлар бойынша шығыстар",
+      "EXPENSES_BY_CATEGORY": "Санаттар бойынша шығыстар",
+      "OTHER": "Басқа"
+    },
     "WELCOME": {
       "SUBTITLE": "Жасаңыз. Ұйымдастырыңыз. Жоспарлаңыз.",
       "NEED_HELP": "Көмек керек пе?",

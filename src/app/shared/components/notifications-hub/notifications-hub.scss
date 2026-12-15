@@ -4,7 +4,7 @@
 :host {
   display: block;
   box-sizing: border-box;
-  padding: 8px;
+  padding: 8px 0;
 }
 
 .notifications-hub {
@@ -31,14 +31,12 @@
   }
 
   &__date {
-    padding-left: 8px;
-    color: $font-color-secondary;
-  }
-
-  &__actions {
-    display: flex;
-    align-items: center;
-    gap: 4px;
+    margin: 2px 0 2px auto;
+    background: $background-primary;
+    border-radius: 20px;
+    padding: 8px 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.1);
+    color: $font-color-primary;
   }
 
   &__header {
@@ -46,6 +44,5 @@
     justify-content: space-between;
     align-items: center;
     padding: 0 8px;
-    height: 42px;
   }
 }

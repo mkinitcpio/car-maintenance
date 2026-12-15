@@ -6,6 +6,9 @@ import { MatIcon } from '@angular/material/icon';
 import { CmTextHeader } from '../typography/text-header/text-header';
 import { CmButton } from '../button/button';
 import { NotificationsHubService } from './notifications-hub.service';
+import { ActionsPanel } from '../actions-panel/actions-panel';
+import { TranslateModule } from '@ngx-translate/core';
+import { LocalizedDatePipe } from '@shared/pipes/localized-date.pipe';
 
 export interface HubNotification {
   severity: NotificationType;
@@ -33,10 +36,12 @@ function at(daysOffset: number, hours: number, minutes: number): Date {
   imports: [
     Notification,
     CmTextBody,
-    DatePipe,
     MatIcon,
     CmTextHeader,
-    CmButton
+    CmButton,
+    ActionsPanel,
+    TranslateModule,
+    LocalizedDatePipe,
   ],
 })
 export class NotificationsHub {

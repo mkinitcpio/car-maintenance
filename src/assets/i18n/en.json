@@ -1,5 +1,14 @@
 {
+  "NOTIFICATIONS_HUB": {
+    "HEADER": "Notifications"
+  },
   "PAGES": {
+    "HOME": {
+      "TITLE": "Home",
+      "EXPENSES_BY_MONTH": "Expenses by Month",
+      "EXPENSES_BY_CATEGORY": "Expenses by Category",
+      "OTHER": "Other"
+    },
     "WELCOME": {
       "SUBTITLE": "Create. Organize. Schedule.",
       "NEED_HELP": "Need Help?",

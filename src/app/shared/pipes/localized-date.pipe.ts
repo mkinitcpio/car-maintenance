@@ -12,7 +12,7 @@ export class LocalizedDatePipe implements PipeTransform {
   constructor(private settingsService: SettingsService) {
   }
 
-  transform(value: number, pattern = 'mediumDate'): any {
+  transform(value: number | Date, pattern = 'mediumDate'): any {
     const lang = this.settingsService.language() === 'en' ? 'en_US' : 'ru';
     const datePipe: DatePipe = new DatePipe(lang);
 

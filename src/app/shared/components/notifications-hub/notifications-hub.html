@@ -1,9 +1,10 @@
 <section class="notifications-hub">
   <header class="notifications-hub__header">
-    <span cmTextHeader="h1">Уведомления</span>
-    <div class="notifications-hub__actions">
+    <span cmTextHeader="h1">{{ "NOTIFICATIONS_HUB.HEADER" | translate }}</span>
+    <cm-actions-panel>
       <button
         cm-button
+        size="small"
         variant="transparent"
         (click)="onClearNotifications()"
       >
@@ -11,18 +12,19 @@
       </button>
       <button
         cm-button
+        size="small"
         variant="transparent"
         (click)="onCloseNotificationsHub()"
       >
         <mat-icon>close</mat-icon>
       </button>
-    </div>
+    </cm-actions-panel>
   </header>
   <main class="notifications-hub__content">
     @for (group of groups; track group.date.getTime()) {
       <div class="notifications-hub__group">
         <span class="notifications-hub__date" cmTextBody="b1:strong">
-          {{ group.date | date: 'dd.MM.yyyy' }}
+          {{ group.date | localizedDate }}
         </span>
 
         @for (notification of group.notifications; track $index) {
